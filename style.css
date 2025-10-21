@@ -1,0 +1,128 @@
+/* Basic centered container */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(135deg, #f0f4ff, #f7f9fc);
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  background: rgb(61, 145, 191);
+  padding: 24px 28px;
+  border-radius: 10px;
+  box-shadow: 0 6px 20px rgba(30,40,80,0.08);
+  width: 360px;
+  max-width: calc(100% - 40px);
+}
+
+h1 {
+  margin-top: 0;
+  font-size: 1.4rem;
+  text-align: center;
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+}
+
+input[type="date"] {
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #dfe6f3;
+  margin-bottom: 12px;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  background: #3b82f6;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.18s ease, transform 0.08s ease, box-shadow 0.12s ease;
+}
+
+button:hover {
+  background: #2563eb;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(59,130,246,0.12);
+}
+
+button:active {
+  transform: translateY(0);
+  opacity: 0.98;
+}
+
+button:focus-visible {
+  outline: 3px solid rgba(59,130,246,0.18);
+  outline-offset: 2px;
+}
+
+input[type="date"] {
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+input[type="date"]:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 6px 20px rgba(59,130,246,0.08);
+  outline: none;
+}
+
+.container {
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.container:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(30,40,80,0.12);
+}
+
+#result {
+  margin-top: 14px;
+  padding: 10px;
+  background: #668dd5;
+  border-radius: 6px;
+  border: 1px solid rgba(227,238,252,0.9);
+  text-align: center;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: center;
+  color: #0f172a;
+  font-weight: 600;
+}
+
+/* Badge style for numeric age parts */
+.age-number {
+  background: linear-gradient(90deg, rgba(59,130,246,0.06), rgba(96,165,250,0.04));
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1px solid rgba(59,130,246,0.08);
+  font-weight: 700;
+}
+
+/* Muted helper text */
+.small {
+  font-size: 0.85rem;
+  color: #6b7280;
+  margin-top: 6px;
+  text-align: center;
+}
+
+@media (max-width: 420px) {
+  .container {
+    padding: 18px;
+    width: 320px;
+  }
+
+  h1 {
+    font-size: 1.2rem;
+  }
+}
